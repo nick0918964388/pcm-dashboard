@@ -2,9 +2,10 @@
 name: pcm-dashboard
 status: backlog
 created: 2025-09-03T16:48:57Z
+updated: 2025-09-03T17:46:36Z
 progress: 0%
 prd: .claude/prds/pcm-dashboard.md
-github: [Will be updated when synced to GitHub]
+github: https://github.com/nick0918964388/pcm-dashboard/issues/1
 ---
 
 # Epic: pcm-dashboard
@@ -111,14 +112,14 @@ Security Layers:
 
 ## Tasks Created
 
-- [ ] 001.md - 專案基礎架構與開發環境建置 (parallel: false)
-- [ ] 002.md - 身份驗證系統與權限管理 (parallel: true)
-- [ ] 003.md - 專案選擇與基礎儀表板框架 (parallel: true)
-- [ ] 004.md - KPI儀表板與資料視覺化組件 (parallel: true)
-- [ ] 005.md - 人力資源管理模組 (刷卡資料整合) (parallel: true)
-- [ ] 006.md - 時程與成本管理模組 (parallel: true)
-- [ ] 007.md - 外部系統整合介面與代理服務 (parallel: true)
-- [ ] 008.md - 系統管理、稽核日誌與效能最佳化 (parallel: true)
+- [ ] #2 - 專案基礎架構與開發環境建置 (parallel: false)
+- [ ] #3 - 身份驗證系統與權限管理 (parallel: true)
+- [ ] #4 - 專案選擇與基礎儀表板框架 (parallel: true)
+- [ ] #5 - KPI儀表板與資料視覺化組件 (parallel: true)
+- [ ] #6 - 人力資源管理模組 (刷卡資料整合) (parallel: true)
+- [ ] #7 - 時程與成本管理模組 (parallel: true)
+- [ ] #8 - 外部系統整合介面與代理服務 (parallel: true)
+- [ ] #9 - 系統管理、稽核日誌與效能最佳化 (parallel: true)
 
 **Total tasks**: 8
 **Parallel tasks**: 7
